@@ -10,7 +10,7 @@ export const clinic = {
   phoneHref: 'tel:+77774414199',
   whatsapp: '77774414199',
   address: 'г. Актобе, 11 мкр., ул. Нагашбая Шайкенова, 2, 1 этаж',
-  hours: '09:00–20:00, приём и в выходные дни', // пусто = строка скрыта
+  hours: 'Пн–Пт 09:00–20:00, Сб–Вс 09:00–18:00', // пусто = строка скрыта
   instagram: 'https://instagram.com/aktobe_dent',
   instagramName: '@aktobe_dent',
   gis: 'https://2gis.kz/aktobe/geo/70000001032523432',
@@ -87,7 +87,7 @@ export const services = [
 export const doctors = [
   { name: 'Кидырбаев Еркебулан Султанбаевич', role: 'Стоматолог-терапевт', exp: '', photo: 'erkebulan.jpg', book: true },
   { name: 'Лахт Александр Владимирович', role: 'Хирург-терапевт', exp: '', photo: 'laht.jpg', book: true },
-  { name: 'Валеев Руслан Райханетдинович', role: 'Основатель · стоматолог-ортопед', exp: '', photo: 'valeev.jpg', book: true },
+  { name: 'Валеев Руслан Райханетдинович', role: 'Основатель · врач стоматолог-ортопед', exp: '', photo: 'valeev.jpg', book: true },
   { name: 'Урадыева Салтанат', role: 'Стоматолог', exp: '', photo: 'saltanat.jpg', book: true }, // фамилия на бейджике размыта — уточнить
   { name: '', role: 'Врач клиники', exp: '', photo: 'doctor-bw.jpg', book: false }, // имя узнать у клиники
   { name: '', role: 'Врач клиники', exp: '', photo: 'doctor-white.jpg', book: false }, // имя узнать у клиники
