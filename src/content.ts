@@ -86,11 +86,11 @@ export const services = [
 // book: можно ли записаться к этому специалисту.
 export const doctors = [
   { name: 'Кидырбаев Еркебулан Султанбаевич', role: 'Стоматолог-терапевт', exp: '', photo: 'erkebulan.jpg', book: true },
+  { name: 'Лахт Александр Владимирович', role: 'Хирург-терапевт', exp: '', photo: 'laht.jpg', book: true },
   { name: 'Валеев Руслан Райханетдинович', role: 'Основатель · стоматолог-ортопед', exp: '', photo: 'valeev.jpg', book: true },
   { name: 'Урадыева Салтанат', role: 'Стоматолог', exp: '', photo: 'saltanat.jpg', book: true }, // фамилия на бейджике размыта — уточнить
   { name: '', role: 'Врач клиники', exp: '', photo: 'doctor-bw.jpg', book: false }, // имя узнать у клиники
   { name: '', role: 'Врач клиники', exp: '', photo: 'doctor-white.jpg', book: false }, // имя узнать у клиники
-  { name: 'Лахт Александр Владимирович', role: 'Стоматолог', exp: '', photo: '', book: true },
   { name: 'Наргиз Канатовна', role: 'Стоматолог', exp: '', photo: '', book: true },
   { name: 'Оксана', role: 'Ассистент стоматолога', exp: '', photo: 'oksana.jpg', book: false },
   { name: '', role: 'Администратор', exp: '', photo: 'admin.jpg', book: false },
