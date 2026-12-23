@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import * as C from '../content'
-import { LangSwitch, useLang, useT } from '../i18n'
+import { LangSwitch, formatDate, useLang, useT } from '../i18n'
 import { useCountUp, useInView } from './hooks'
 import Carousel from './Carousel'
 
@@ -175,7 +175,7 @@ export function Owner() {
         {C.owner.quote ? (
           <blockquote className="font-display text-2xl md:text-3xl leading-snug text-text">«{C.owner.quote}»</blockquote>
         ) : (
-          <p className="text-lg leading-relaxed text-sub max-w-xl">{t('Руслан Райханетдинович — основатель Aktobe Dent и врач стоматолог-ортопед. Пациенты клиники ставят ей 5,0 в 2ГИС: более 1 400 оценок и 1 296 отзывов.')}</p>
+          <p className="text-lg leading-relaxed text-sub max-w-xl">{t('Руслан Райханетдинович — основатель Aktobe Dent и врач стоматолог-ортопед. Пациенты ставят клинике 5,0 в 2ГИС: более 1 400 оценок и 1 296 отзывов.')}</p>
         )}
         <div className="flex flex-wrap gap-3">
           {C.owner.facts.map((f) => <span key={f} className="px-4 py-2 rounded-full border border-line bg-white text-sm font-semibold">{t(f)}</span>)}
@@ -257,6 +257,7 @@ export function Achievements() {
 /* ---------------- Отзывы ---------------- */
 export function Reviews() {
   const t = useT()
+  const { lang } = useLang()
   return (
     <section id="reviews" className="py-24 md:py-32 overflow-hidden">
       <div className="max-w-[1240px] mx-auto px-5 md:px-8 flex flex-wrap items-end justify-between gap-8 mb-12">
@@ -280,7 +281,7 @@ export function Reviews() {
             <blockquote className="text-[17px] leading-relaxed">«{r.text}»</blockquote>
             <figcaption className="mt-auto flex items-center gap-3">
               <span className="w-10 h-10 shrink-0 rounded-full bg-ink text-mint font-bold flex items-center justify-center">{r.name.charAt(0)}</span>
-              <span className="flex flex-col leading-tight"><span className="font-bold">{r.name}</span><span className="text-sm text-sub">{r.date} · 2ГИС</span></span>
+              <span className="flex flex-col leading-tight"><span className="font-bold">{r.name}</span><span className="text-sm text-sub">{formatDate(r.date, lang)} · 2ГИС</span></span>
             </figcaption>
           </figure>
         ))}

@@ -20,7 +20,7 @@ export default function App() {
       {/* ГЛАВНЫЙ ЭКРАН с 3D-зубом */}
       <section className="relative bg-ink text-cream overflow-hidden lg:min-h-[100svh] flex flex-col lg:flex-row lg:items-center">
         <div className="absolute inset-0 pointer-events-none bg-[radial-gradient(ellipse_at_70%_50%,rgba(245,212,59,.10),transparent_60%)]" aria-hidden="true" />
-        <div className="relative z-10 max-w-[1240px] w-full mx-auto px-5 md:px-8 pt-20 sm:pt-24 lg:py-32 pointer-events-none">
+        <div className="relative z-10 max-w-[1240px] w-full mx-auto px-5 md:px-8 pt-20 sm:pt-24 pb-8 lg:py-32 pointer-events-none">
           <div className="max-w-[620px] flex flex-col gap-4 sm:gap-5 md:gap-7">
             <p className="kicker text-mint">{t(hero.kicker)}</p>
             <h1 className="font-display font-medium uppercase leading-[0.98] text-[clamp(34px,7vw,108px)]">{t(hero.title)}</h1>
@@ -34,8 +34,8 @@ export default function App() {
             <HeroStats />
           </div>
         </div>
-        <Suspense fallback={<div className="relative z-0 w-full h-[340px] sm:h-[400px] -mt-2 mb-6 lg:m-0 lg:absolute lg:inset-0 lg:left-[38%] lg:h-auto cursor-grab active:cursor-grabbing" />}>
-          <Tooth3D className="relative z-0 w-full h-[340px] sm:h-[400px] -mt-2 mb-6 lg:m-0 lg:absolute lg:inset-0 lg:left-[38%] lg:h-auto cursor-grab active:cursor-grabbing" />
+        <Suspense fallback={null}>
+          <Tooth3D className="relative z-0 w-full h-[260px] sm:h-[400px] -mt-4 mb-2 lg:m-0 lg:absolute lg:inset-0 lg:left-[38%] lg:h-auto cursor-grab active:cursor-grabbing" />
         </Suspense>
         <p className="hidden lg:block absolute right-8 bottom-7 kicker text-muted pointer-events-none">{t('Покрутите зуб мышкой · нажмите')}</p>
       </section>

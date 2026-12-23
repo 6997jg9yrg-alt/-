@@ -1,4 +1,4 @@
-import { useEffect, useRef } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import * as THREE from 'three'
 
 // ---------- форма зуба как "облако частиц" (signed distance function) ----------
@@ -62,6 +62,7 @@ function dotTexture() {
 
 export default function Tooth3D({ className = '', progressRef }: { className?: string; progressRef?: { current: number } }) {
   const host = useRef<HTMLDivElement>(null)
+  const [noGL, setNoGL] = useState(false)
 
   useEffect(() => {
     const el = host.current
@@ -70,7 +71,8 @@ export default function Tooth3D({ className = '', progressRef }: { className?: s
     try {
       renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true })
     } catch {
-      return // нет WebGL — просто не показываем 3D
+      setNoGL(true) // нет WebGL — убираем блок целиком, чтобы не было пустого места
+      return
     }
     const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches
     renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2))
@@ -206,5 +208,6 @@ export default function Tooth3D({ className = '', progressRef }: { className?: s
     }
   }, [progressRef])
 
+  if (noGL) return null
   return <div ref={host} className={className} aria-hidden="true" style={{ touchAction: 'pan-y' }} />
 }
