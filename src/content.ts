@@ -88,7 +88,7 @@ export const doctors = [
   { name: 'Кидырбаев Еркебулан Султанбаевич', role: 'Стоматолог-терапевт', exp: '', photo: 'erkebulan.jpg', book: true },
   { name: 'Лахт Александр Владимирович', role: 'Хирург-терапевт', exp: '', photo: 'laht.jpg', book: true },
   { name: 'Валеев Руслан Райханетдинович', role: 'Основатель · врач стоматолог-ортопед', exp: '', photo: 'valeev.jpg', book: true },
-  { name: 'Урадыева Салтанат', role: 'Стоматолог', exp: '', photo: 'saltanat.jpg', book: true }, // фамилия на бейджике размыта — уточнить
+  { name: 'Уралдыева Салтанат Амиржановна', role: 'Стоматолог-терапевт', exp: '', photo: 'saltanat.jpg', book: true },
   { name: '', role: 'Врач клиники', exp: '', photo: 'doctor-bw.jpg', book: false }, // имя узнать у клиники
   { name: '', role: 'Врач клиники', exp: '', photo: 'doctor-white.jpg', book: false }, // имя узнать у клиники
   { name: 'Наргиз Канатовна', role: 'Стоматолог', exp: '', photo: '', book: true },
