@@ -197,6 +197,7 @@ export function History() {
           <div className="reveal">
             <p className="kicker text-teal mb-3">{t('О клинике')}</p>
             <h2 className="h2">{t('Клиника в цифрах')}</h2>
+            {C.about && <p className="text-lg leading-relaxed text-sub mt-6 max-w-xl">{t(C.about)}</p>}
           </div>
           <div className="reveal rounded-[2rem] overflow-hidden aspect-[16/10]">
             <img src={C.photoUrl(C.clinicPhoto)} alt={t('Врач Aktobe Dent на приёме')} className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" loading="lazy" />
